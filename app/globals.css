@@ -370,7 +370,6 @@ main {
 
 .model-card:hover {
   transform: translateY(-10px);
-  border-color: #e60000;
   box-shadow: 0 15px 35px rgba(230, 0, 0, 0.15);
 }
 
